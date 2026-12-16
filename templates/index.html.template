@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TESA Gaming - ${CIUDAD}</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: ${COLOR};
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header h2 {
+            margin: 15px 0;
+        }
+
+        nav {
+            background: #020617;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .bienvenida {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .producto {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+
+        .producto:hover {
+            border-color: ${COLOR};
+        }
+
+        .icono {
+            font-size: 55px;
+        }
+
+        .precio {
+            color: #4ade80;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        button {
+            background: ${COLOR};
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .informacion {
+            margin-top: 35px;
+            padding: 25px;
+            background: #1e293b;
+            border-radius: 15px;
+        }
+
+        .estado {
+            color: #4ade80;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #020617;
+            padding: 25px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>TESA GAMING</h1>
+
+        <h2>Sucursal ${CIUDAD}</h2>
+
+        <p>Tu universo de videojuegos</p>
+
+<p style="background:#facc15;color:#000;padding:15px;border-radius:10px;">
+    GRAN PROMOCION NAVIDENA - VERSION 2.0
+</p>
+
+    </header>
+
+    <nav>
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#productos">Productos</a>
+
+        <a href="#informacion">Informacion</a>
+
+    </nav>
+
+    <main>
+
+        <section class="bienvenida" id="inicio">
+
+            <h2>Bienvenidos a TESA Gaming</h2>
+
+            <p>
+                Encuentra las mejores consolas
+                y videojuegos en nuestra sucursal
+                de ${CIUDAD}.
+            </p>
+
+        </section>
+
+        <section class="productos" id="productos">
+
+            <article class="producto">
+
+                <div class="icono">&#127918;</div>
+
+                <h2>PlayStation 5</h2>
+
+                <p>Consola de nueva generacion</p>
+
+                <p class="precio">$499</p>
+
+                <button onclick="comprar('PlayStation 5')">
+                    Comprar
+                </button>
+
+            </article>
+
+            <article class="producto">
+
+                <div class="icono">&#127918;</div>
+
+                <h2>Nintendo Switch</h2>
+
+                <p>Entretenimiento para toda la familia</p>
+
+                <p class="precio">$299</p>
+
+                <button onclick="comprar('Nintendo Switch')">
+                    Comprar
+                </button>
+
+            </article>
+
+            <article class="producto">
+
+                <div class="icono">&#127918;</div>
+
+                <h2>Xbox Series X</h2>
+
+                <p>Potencia y rendimiento</p>
+
+                <p class="precio">$499</p>
+
+                <button onclick="comprar('Xbox Series X')">
+                    Comprar
+                </button>
+
+            </article>
+<article class="producto">
+
+    <div class="icono">&#127918;</div>
+
+    <h2>Mario Kart</h2>
+
+    <p>Nuevo videojuego disponible</p>
+
+    <p class="precio">$59.99</p>
+
+    <button onclick="comprar('Mario Kart')">
+        Comprar
+    </button>
+
+</article>
+
+        </section>
+
+        <section class="informacion" id="informacion">
+
+            <h2>Informacion del sistema</h2>
+
+            <p>Sucursal: ${CIUDAD}</p>
+
+            <p>Version: ${VERSION}</p>
+
+            <p>Ambiente: ${AMBIENTE}</p>
+
+            <p>Servidor: Nginx</p>
+
+            <p>Tecnologia: Docker</p>
+
+            <p class="estado">
+                Estado: SERVICIO OPERATIVO
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>TESA GAMING - 2026</p>
+
+        <p>DEVOPS - DOCKER Y DEPLOY</p>
+
+        <p>Docente: Jorge Manuel Abudeye Vinueza</p>
+
+    </footer>
+
+    <script>
+
+        function comprar(producto) {
+
+            alert(
+                "Producto seleccionado: " +
+                producto +
+                "\nSucursal: ${CIUDAD}" +
+                "\nGracias por visitar TESA Gaming"
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>
