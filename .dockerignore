@@ -1,0 +1,10 @@
+.env
+.env.*
+.git
+.github
+*.zip
+*.pdf
+*.log
+*.bak
+respaldos
+evidencias
